@@ -6,4 +6,4 @@ Unfiltered SaaS ideas:
 * Wedding planner
 * Hosted CV
 * Recursive Kanban board
-* Fb, Twitter, Instagram, etc consolidator
+* Fb, Twitter, Instagram, RSS, etc consolidator
