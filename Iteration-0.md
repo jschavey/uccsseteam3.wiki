@@ -7,3 +7,4 @@ Unfiltered SaaS ideas:
 * Hosted CV
 * Recursive Kanban board
 * Fb, Twitter, Instagram, RSS, etc consolidator
+* File Encryption
